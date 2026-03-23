@@ -5,6 +5,10 @@ import numpy as np
 import pickle
 from io import BytesIO
 import pandas as pd
+import os
+
+# Set working directory to script location
+os.chdir(os.path.dirname(os.path.abspath(__file__)))
 
 app = Flask(__name__)
 
